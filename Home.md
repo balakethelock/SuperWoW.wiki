@@ -18,6 +18,7 @@ Function changes:
 - CastSpellByName function now takes unit as 2nd argument instead of OnSelf
 - UnitExists now also returns GUID of unit
 - UnitDebuff and UnitBuff now additionally return the id of the aura
+- Using UnitMana("player") as a druid now always returns your current form power and caster form mana at the same time.
 - frame:GetName(1) can now be used on nameplate frames to return the GUID of the attached unit.
 - SetRaidTarget now accepts 3rd argument "local" flag to assign a mark to your own client. This allows using target markers while solo.
 - LootSlot(slotid) that was previously used only to confirm "are you sure you want to loot this item" now has the usage format LootSlot(slotid [, forceloot]). LootSlot(slotid, 1) can now be used to actually loot a slot.
