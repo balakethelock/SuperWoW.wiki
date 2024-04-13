@@ -19,3 +19,9 @@ if (GetFileAttributes(pSuperWoWPath) != INVALID_FILE_ATTRIBUTES)`
 }
 ```
 - The final product should look like [this](https://github.com/balakethelock/SuperWoW/assets/111737968/317d5e55-1870-4329-bcb4-19074932b368). Pepopo has a precompiled compatible version of VanillaFixes [here](https://github.com/pepopo978/vanillafixes/releases/tag/superwow).
+
+## wowreeb launcher:
+- Add this line to the <Realm> section of the wowreeb config file (editing the path appropriately):
+
+`<DLL Path="path\to\SuperWoW\SuperWoWhook.dll" />`
+- You can leave the <DLL /> tags for VfPatcher and/or nampower if you're using them, as SuperWoW won't conflict.
