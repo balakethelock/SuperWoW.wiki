@@ -24,7 +24,7 @@ Function changes:
 - frame:GetName(1) can now be used on nameplate frames to return the GUID of the attached unit.
 - SetRaidTarget now accepts 3rd argument "local" flag to assign a mark to your own client. This allows using target markers while solo.
 - LootSlot(slotid) that was previously used only to confirm "are you sure you want to loot this item" now has the usage format LootSlot(slotid [, forceloot]). LootSlot(slotid, 1) can now be used to actually loot a slot.
-- GetContainerItemInfo now returns item's charges instead of stacks if the item is not stackable & has charges.
+- GetContainerItemInfo now returns item's charges instead of stacks if the item is not stackable & has charges. Charges are given as a negative number.
 - GetWeaponEnchantInfo() now can accept a friendly player (ex: party1) as argument. If used in this way, it gives the name of the temporary enchant on that player's mainhand & offhand. Old functionality is preserved for own player's enchant duration & stacks.
 - Macros can now be treated by the game as an item or a spell action by starting the macro with: "/tooltip spell:spellid" or "/tooltip item:itemid" respectively.
 - GetActionCount, GetActionCooldown, and ActionIsConsumable now work for macros returning the result of the linked spell or item.
