@@ -15,9 +15,10 @@ arg1: casterGUID. arg2: targetGUID. arg3: event type ("START", "CAST", "FAIL", "
 - Targeting circle spells such as Blizzard or Flamestrike no longer show the "I can't cast this ability while moving error" to stop from entering their targeting circle mode.
 - New CVar "BackgroundSound" to enable or disable background sound while tabbed out (default = "0", can be "0" or "1")
 - New CVar "FoV" to set camera field of view (default = "1.57", can be any value from "0.1" to "3.14")
+- New CVar "SelectionCircleStyle" to set a [different appearance](https://github.com/balakethelock/SuperWoW/wiki/Changelog#14042024--110) for the target circle.
 
 Function changes:
-- CastSpellByName function now takes unit as 2nd argument instead of OnSelf
+- CastSpellByName function now can take unit as 2nd argument in addition to true/false OnSelf flag
 - UnitExists now also returns GUID of unit
 - UnitDebuff and UnitBuff now additionally return the id of the aura
 - Using UnitMana("player") as a druid now always returns your current form power and caster form mana at the same time.
