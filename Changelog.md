@@ -1,2 +1,12 @@
 ### 12/04/2024 : 1.0.0
 - First release
+
+### 14/04/2024 : 1.1.0
+- Fixed bug causing crash with SetMouseoverUnit
+- CastSpellByName is now reverse compatible & can once again accept 1, 0, true, or false as OnSelf flags, in addition to the custom targeting by unit string.
+- Added SelectionCircleStyle CVar.
+- - "1" == [default classic style](https://github.com/balakethelock/SuperWoW/assets/111737968/5086467b-eb63-40aa-aec9-05d9848e8140)
+- - "2" == [full circle style](https://github.com/balakethelock/SuperWoW/assets/111737968/6d6db191-bc61-44b0-81ac-54d614bf4db9)
+- - "3" == [pointed circle style](https://github.com/balakethelock/SuperWoW/assets/111737968/be99853f-1754-47df-a6fa-818a52da2e71)
+- - "4" == [facing classic style](https://github.com/balakethelock/SuperWoW/assets/111737968/550a443e-ea17-43b9-9d51-238672953b62)
+- - If you want to use styles 2 or 3 you have to download the textures [here](https://github.com/balakethelock/SuperWoW/releases/tag/Patch)
