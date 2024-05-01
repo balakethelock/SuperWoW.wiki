@@ -4,7 +4,7 @@ SuperWoW is compatible with VanillaTweaks, though some features will overwrite e
 - SuperWoW's autoloot mode lua function will be reversed by VanillaTweaks' reverse shift autoloot tweak.
 
 ## VanillaFixes:
-The latest version of [VanillaFixes](https://github.com/hannesmann/vanillafixes) is automatically compatible with SuperWoW. Place `"SuperWoWhook.dll"` file in your game directory and launch the game frm the VanillaFixes launcher.
+The latest version of [VanillaFixes](https://github.com/hannesmann/vanillafixes) is automatically compatible with SuperWoW. Place `"SuperWoWhook.dll"` file in your game directory and launch the game from the VanillaFixes launcher.
 
 ## wowreeb launcher:
 - Add this line to the <Realm> section of the wowreeb config file (editing the path appropriately):
