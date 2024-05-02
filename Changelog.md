@@ -10,3 +10,7 @@
 - - "3" == [pointed circle style](https://github.com/balakethelock/SuperWoW/assets/111737968/be99853f-1754-47df-a6fa-818a52da2e71)
 - - "4" == [facing classic style](https://github.com/balakethelock/SuperWoW/assets/111737968/550a443e-ea17-43b9-9d51-238672953b62)
 - - If you want to use styles 2 or 3 you have to download the textures [here](https://github.com/balakethelock/SuperWoW/releases/tag/Patch)
+
+### 02/05/2024 : 1.2.0
+- Fixed bug with strings being turned to lowercase
+- Added UncapSounds CVar. Set to "1" to remove the hardcoded soundchannels limit (you still have to set software sound channels to a high number if you want the max number of soundeffects played by the game)
