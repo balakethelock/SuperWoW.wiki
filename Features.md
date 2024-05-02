@@ -14,6 +14,7 @@ arg1: casterGUID. arg2: targetGUID. arg3: event type ("START", "CAST", "FAIL", "
 - Removed range limit on seeing friendly players equipped items. This is to allow addons such as AdvancedVanillaCombatLog to build profiles of raid members without requiring every individual raid member to download a helper addon and communicate the information to each other.
 - Targeting circle spells such as Blizzard or Flamestrike no longer show the "I can't cast this ability while moving error" to stop from entering their targeting circle mode.
 - New CVar "BackgroundSound" to enable or disable background sound while tabbed out (default = "0", can be "0" or "1")
+- New CVar "UncapSounds". set to "1" to remove the hardcoded soundchannels limit. If you want true uncapped sound experience you still have accompany this CVAR with setting "SoundSoftwareChannels" and "SoundMaxHardwareChannels" to a high number (either by lua function, config.wtf edit or using VanillaTweaks)
 - New CVar "FoV" to set camera field of view (default = "1.57", can be any value from "0.1" to "3.14")
 - New CVar "SelectionCircleStyle" to set a [different appearance](https://github.com/balakethelock/SuperWoW/wiki/Changelog#14042024--110) for the target circle.
 
