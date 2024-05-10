@@ -14,3 +14,4 @@
 ### 02/05/2024 : 1.1.1
 - Fixed bug with strings being turned to lowercase
 - Added UncapSounds CVar. Set to "1" to remove the hardcoded soundchannels limit (you still have to set software sound channels to a high number if you want the max number of soundeffects played by the game)
+- added new unit "mark1" to "mark8" that selects the corresponding target marker. explanation: UnitName("mark8") returns the name of the unit marked skull
