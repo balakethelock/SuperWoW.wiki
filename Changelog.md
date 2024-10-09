@@ -19,3 +19,6 @@
 ### 05/09/2024 : 1.1.2
 - Fixed UnitExists function (the invisible target bug)
 - Fixed UnitBuff and UnitDebuff returning negative spell id.
+
+### 09/10/2024 : 1.1.3
+- Fixed some crashes with custom spells
