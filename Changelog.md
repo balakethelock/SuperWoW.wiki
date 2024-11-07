@@ -22,3 +22,7 @@
 
 ### 09/10/2024 : 1.1.3
 - Fixed some crashes with custom spells
+
+### 07/11/2024 : 1.2
+- Better compatibility with spell links of various addons. Now all spells use "enchant:" syntax for their hyperlinks. Update to latest SuperAPI for better support.
+- New global variables SUPERWOW_STRING and SUPERWOW_VERSION give version info for addons.
