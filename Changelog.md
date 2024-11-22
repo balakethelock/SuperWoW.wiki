@@ -26,3 +26,7 @@
 ### 07/11/2024 : 1.2
 - Better compatibility with spell links of various addons. Now all spells use "enchant:" syntax for their hyperlinks. Update to latest SuperAPI for better support.
 - New global variables SUPERWOW_STRING and SUPERWOW_VERSION give version info for addons.
+
+### 22/11/2024 : 1.3
+- Autoloot now works on enchanting & pick pocket.
+- Added ImportFile and ExportFile functions to both FrameXML and GlueXML.
