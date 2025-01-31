@@ -1,6 +1,6 @@
 SuperWoW features list as of 11/04/2024:
 - Healing appears on floating combat text.
-- Chatbbubbles appear at 60 yard range instead of 20, and they can appear with nameplates activated
+- Chatbubbles appear at 60 yard range instead of 20, and they can appear with nameplates activated
 - Chatbubbles work for raid, bg, whisper chat
 - Chat links of spells & crafting recipes now supported by client, can be grabbed directly from wowhead.
 - Fully absorbed damage is now correctly shown in combat log instead of saying "unit absorbs the attack".
@@ -8,8 +8,9 @@ SuperWoW features list as of 11/04/2024:
 - Your personal buff bar now shows all your buffs including ones that don't normally have an icon.
 - Added "UNIT_CASTEVENT" event that tracks units cast starts, finishes, interrupts, channels, and swings (differentiates mainhand & offhand)
 arg1: casterGUID. arg2: targetGUID. arg3: event type ("START", "CAST", "FAIL", "CHANNEL", "MAINHAND", "OFFHAND"). arg4: spell id. arg5: cast duration.
-- Default combat log mode now appends owner name to combat log messages that have a owned unit such as a pet or totem.
-- Added Raw combat log mode that replaces all names in the combat log with GUID of the unit.
+- Added "RAW_COMBATLOG" event that signals the RAW version of all combat log events. arg1: original event name. arg2: event text with GUIDs
+- Raw combat log events are logged into WoWRawCombatLog.txt concurrently with original WoWCombatLog.txt if logging is enabled.
+- Combat log now appends owner name to combat log messages that have a owned unit such as a pet or totem.
 - The default event SPELLCAST_START now triggers on ranged weapon abilities like Aimed Shot & Multishot.
 - Removed range limit on seeing friendly players equipped items. This is to allow addons such as AdvancedVanillaCombatLog to build profiles of raid members without requiring every individual raid member to download a helper addon and communicate the information to each other.
 - Targeting circle spells such as Blizzard or Flamestrike no longer show the "I can't cast this ability while moving error" to stop from entering their targeting circle mode.
@@ -17,6 +18,7 @@ arg1: casterGUID. arg2: targetGUID. arg3: event type ("START", "CAST", "FAIL", "
 - New CVar "UncapSounds". set to "1" to remove the hardcoded soundchannels limit. If you want true uncapped sound experience you still have accompany this CVAR with setting "SoundSoftwareChannels" and "SoundMaxHardwareChannels" to a high number (either by lua function, config.wtf edit or using VanillaTweaks)
 - New CVar "FoV" to set camera field of view (default = "1.57", can be any value from "0.1" to "3.14")
 - New CVar "SelectionCircleStyle" to set a [different appearance](https://github.com/balakethelock/SuperWoW/wiki/Changelog#14042024--110) for the target circle.
+- New CVar "LootSparkle" to toggle Sparkling effect on lootable treasure.
 
 Function changes:
 - CastSpellByName function now can take unit as 2nd argument in addition to true/false OnSelf flag
@@ -35,7 +37,7 @@ For example, you can create a macro that starts with "/tooltip item:18641" and a
 
 New functions:
 - GetPlayerBuffID(buffindex) function that returns id of the aura.
-- CombatLogAdd("text") function that prints a message directly to the combatlog file.
+- CombatLogAdd("text"[, addToRawLog]) function that prints a message directly to the combatlog file. If flag is set, prints the message to the raw combatlog file instead.
 - SpellInfo(spellid) function that returns information about a spell id (name, rank, texture file, minrange, max range to target).
 - TrackUnit(unitid) function that adds a **friendly** unit to the minimap.
 - UnitPosition(unitid) function that returns coordinates of a **friendly** unit.
