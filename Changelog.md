@@ -30,3 +30,12 @@
 ### 22/11/2024 : 1.3
 - Autoloot now works on enchanting & pick pocket.
 - Added ImportFile and ExportFile functions to both FrameXML and GlueXML.
+
+### 31/01/2024 : 1.4
+- Fixed some unit signal events not always firing.
+- Added LootSparkle CVar to show sparkles on lootable treasure.
+- Reworked Raw GUID log. Raw Combat Log entries are now **always** accessible through the event RAW_COMBATLOG (arg1 = original event name, arg2 = text with GUID). This comes with removing the option to turn raw GUID mode on/off through LoggingCombat("RAW").
+- Raw Combat Log also comes with its own separate txt file.
+- lua function CombatLogAdd("text") now can accept a flag as 2nd argument to instead add the message to the raw log like so:
+/run CombatLogAdd("hi world") --add the text to WoWCombatLog.txt
+/run CombatLogAdd("hi world", 1) --add the text to WoWRawCombatLog.txt
