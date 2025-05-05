@@ -39,3 +39,12 @@
 - lua function CombatLogAdd("text") now can accept a flag as 2nd argument to instead add the message to the raw log like so:
 /run CombatLogAdd("hi world") --add the text to WoWCombatLog.txt
 /run CombatLogAdd("hi world", 1) --add the text to WoWRawCombatLog.txt
+
+### DD/MM/2025 : 2.0
+- Code refactoring and performance boost.
+- Split TrackUnit function to two separate functions, TrackUnit and UntrackUnit. UntrackUnit("all") can be used remove tracking from all units.
+- Added UnitNameplate("unit") function that returns Nameplate frame.
+- New ChatBubbleCvars: ChatBubbleRange (10-200 yards), ChatBubblesRaid, ChatBubblesBattleground, ChatBubblesWhisper, ChatBubblesCreatures
+- Added NameplateRange CVar (10-80 yards). This takes precedance over all client modifications for Nameplate range.
+- Added NameplateMotion CVar: 0 = Overlap. 1 = Default spread. 2 = Smart spread.
+- Added CREATE_CHATBUBBLE event. arg1 = chatbubble frame, arg2 = unit GUID.
