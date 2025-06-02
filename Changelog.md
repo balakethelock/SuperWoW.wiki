@@ -44,6 +44,7 @@
 - Code refactoring and performance boost.
 - Split TrackUnit function to two separate functions, TrackUnit and UntrackUnit. UntrackUnit("all") can be used remove tracking from all units.
 - Added UnitNameplate("unit") function that returns Nameplate frame.
+- Added CanLootUnit("unit") function that returns whether a unit has loot inside.
 - New ChatBubbleCvars: ChatBubbleRange (10-200 yards), ChatBubblesRaid, ChatBubblesBattleground, ChatBubblesWhisper, ChatBubblesCreatures
 - Added NameplateRange CVar (10-80 yards). This takes precedance over all client modifications for Nameplate range.
 - Added NameplateMotion CVar: 0 = Overlap. 1 = Default spread. 2 = Smart spread.
