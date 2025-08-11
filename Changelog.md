@@ -43,6 +43,7 @@
 ### DD/MM/2025 : 2.0
 - Code refactoring and performance boost.
 - Split TrackUnit function to two separate functions, TrackUnit and UntrackUnit. UntrackUnit("all") can be used remove tracking from all units.
+- Second Argument of function CastSpellByName can now accept "CLICK" to instantly cast reticle spells on mouseover location (bypassing targeting circle mode)
 - Added UnitNameplate("unit") function that returns Nameplate frame.
 - Added CanLootUnit("unit") function that returns whether a unit has loot inside.
 - New ChatBubbleCvars: ChatBubbleRange (10-200 yards), ChatBubblesRaid, ChatBubblesBattleground, ChatBubblesWhisper, ChatBubblesCreatures
