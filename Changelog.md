@@ -48,4 +48,5 @@
 - New ChatBubbleCvars: ChatBubbleRange (10-200 yards), ChatBubblesRaid, ChatBubblesBattleground, ChatBubblesWhisper, ChatBubblesCreatures
 - Added NameplateRange CVar (10-80 yards). This takes precedance over all client modifications for Nameplate range.
 - Added NameplateMotion CVar: 0 = Overlap. 1 = Default spread. 2 = Smart spread.
+- Added HealingText CVar to toggle Floating Healing Text.
 - Added CREATE_CHATBUBBLE event. arg1 = chatbubble frame, arg2 = unit GUID.
