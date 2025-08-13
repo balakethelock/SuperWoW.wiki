@@ -51,3 +51,8 @@
 - Added NameplateMotion CVar: 0 = Overlap. 1 = Default spread. 2 = Smart spread.
 - Added HealingText CVar to toggle Floating Healing Text.
 - Added CREATE_CHATBUBBLE event. arg1 = chatbubble frame, arg2 = unit GUID.
+- Added CursorPosition() function that returns world XYZ coordinates of mouseover.
+- Added GetWorldLocMapPosition(continent, x, y) that returns map XY coordinates from a world XYZ coordinate and continent index.
+- Added GetMapPositionWorldLoc(continentIndex, zoneIndex, mapX, mapY) that returns world XYZ coordinates from map XY coordinates.
+- Added GetMapBoundaries(continentIndex, zoneIndex) that returns left, right, top and bottom boundaries of a map.
+- Added IsSwimming(), IsMounted(), isIndoors() functions to return the status of the player.
