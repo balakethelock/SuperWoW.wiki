@@ -56,4 +56,4 @@
 - Added GetMapPositionWorldLoc(continentIndex, zoneIndex, mapX, mapY) that returns world XYZ coordinates from map XY coordinates.
 - Added GetMapBoundaries(continentIndex, zoneIndex) that returns left, right, top and bottom boundaries of a map.
 - Added IsSwimming(), IsMounted(), isIndoors() functions to return the status of the player.
-- Added GetSpeed() function to return runSpeed, swimSpeed of the player.
+- Added GetSpeed() function to return runSpeed, swimSpeed of the player in yards per second (7 yards = 100% movement speed)
