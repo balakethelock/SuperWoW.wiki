@@ -40,7 +40,7 @@
 /run CombatLogAdd("hi world") --add the text to WoWCombatLog.txt
 /run CombatLogAdd("hi world", 1) --add the text to WoWRawCombatLog.txt
 
-### DD/MM/2025 : 2.0
+### 10/07/2026: 2.0
 - Code refactoring and performance boost.
 - Split TrackUnit function to two separate functions, TrackUnit and UntrackUnit. UntrackUnit("all") can be used remove tracking from all units.
 - Second Argument of function CastSpellByName can now accept "CLICK" to instantly cast reticle spells on mouseover location (bypassing targeting circle mode)
