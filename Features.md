@@ -1,4 +1,4 @@
-SuperWoW features list as of 10/07/2026:
+SuperWoW features list as of 15/07/2026:
 - Healing appears on floating combat text. HealingText CVar to toggle Floating Healing Text.
 - New ChatBubbleCvars: ChatBubbleRange (10-200 yards), ChatBubblesRaid, ChatBubblesBattleground, ChatBubblesWhisper, ChatBubblesCreatures
 - Chat links of spells & crafting recipes now supported by client, can be grabbed directly from wowhead.
@@ -32,6 +32,8 @@ Function changes:
 - LootSlot(slotid) that was previously used only to confirm "are you sure you want to loot this item" now has the usage format LootSlot(slotid [, forceloot]). LootSlot(slotid, 1) can now be used to actually loot a slot.
 - GetContainerItemInfo now returns item's charges instead of stacks if the item is not stackable & has charges. Charges are given as a negative number.
 - GetWeaponEnchantInfo() now can accept a friendly player (ex: party1) as argument. If used in this way, it gives the name of the temporary enchant on that player's mainhand & offhand. Old functionality is preserved for own player's enchant duration & stacks.
+- Added GetWeaponEnchantID(unit). Returns mainhand and offhand temporary enchant ID.
+
 - Macros can now be treated by the game as an item or a spell action by starting the macro with: "/tooltip spell:spellid" or "/tooltip item:itemid" respectively.
 - GetActionCount, GetActionCooldown, and ActionIsConsumable now work for macros returning the result of the linked spell or item.
 For example, you can create a macro that starts with "/tooltip item:18641" and all of these functions will treat it as if it's the item 18641 (dense dynamite), even if the macro will cast a different action on press.
@@ -57,6 +59,11 @@ New functions:
 - GetMapBoundaries(continentIndex, zoneIndex) that returns left, right, top and bottom boundaries of a map.
 - IsSwimming(), IsMounted(), isIndoors() functions to return the status of the player.
 - GetSpeed() function to return runSpeed, swimSpeed of the player in yards per second (7 yards = 100% movement speed)
+- GetSendMailItemLink(). Returns Hyperlink for the item in Sending Mail slot.
+- GetInboxItemLink(itemIndex). Returns Hyperlink for the item in Mailbox slot.
+- GetQuestID(questIndex). Returns ID of the quest in the questlog slot.
+- GetQuestLink(questID). Returns Hyperlink for the quest ID from client cache. If no entry in cache, returns nil and fills the cache from server (fires event QUEST_LOG_UPDATE)
+- Tooltip SetHyperlink now supports quest hyperlinks with information from client cache. If no entry in cache, fills the cache from server. Generate Hyperlinks with GetQuestLink or get them directly from Wowhead.
 
 
 - all functions that accept a unit as argument ("player", "target", "mouseover") now can accept an additional suffix "owner" which returns the owner of the unit (example, if you target a totem and do UnitName("targetowner") you'll get the name of the shaman).
