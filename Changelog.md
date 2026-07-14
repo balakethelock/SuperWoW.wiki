@@ -57,3 +57,13 @@
 - Added GetMapBoundaries(continentIndex, zoneIndex) that returns left, right, top and bottom boundaries of a map.
 - Added IsSwimming(), IsMounted(), isIndoors() functions to return the status of the player.
 - Added GetSpeed() function to return runSpeed, swimSpeed of the player in yards per second (7 yards = 100% movement speed)
+
+### 15/07/2026: 2.1
+- Improvements to NameplateMotion Smart Spread mode.
+- Added GetWeaponEnchantID(unit). Returns mainhand and offhand temporary enchant ID.
+- Added GetSendMailItemLink(). Returns Hyperlink for the item in Sending Mail slot.
+- Added GetInboxItemLink(itemIndex). Returns Hyperlink for the item in Mailbox slot.
+- Added GetQuestID(questIndex). Returns ID of the quest in the questlog slot.
+- Added GetQuestLink(questID). Returns Hyperlink for the quest ID from client cache. If no entry in cache, returns nil and fills the cache from server (fires event QUEST_LOG_UPDATE)
+- Tooltip SetHyperlink now supports quest hyperlinks with information from client cache. If no entry in cache, fills the cache from server.
+Generate Hyperlinks with GetQuestLink or get them directly from Wowhead.
