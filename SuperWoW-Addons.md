@@ -1,3 +1,6 @@
+### Help us fill the list!
+Send all SuperWoW addons by github pull request or message in the SuperWoW Discord
+
 ## SuperWoW Addons
 [AutoLock](https://github.com/DavidBecht/AutoLock)	Priority-based spell rotation addon for Warlocks.
 
