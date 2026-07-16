@@ -67,3 +67,8 @@
 - Added GetQuestLink(questID). Returns Hyperlink for the quest ID from client cache. If no entry in cache, returns nil and fills the cache from server (fires event QUEST_LOG_UPDATE)
 - Tooltip SetHyperlink now supports quest hyperlinks with information from client cache. If no entry in cache, fills the cache from server.
 Generate Hyperlinks with GetQuestLink or get them directly from Wowhead.
+
+### 16/07/2026: 2.2
+- More Improvements to NameplateMotion Smart Spread mode, added Compact Spread mode.
+- Refactored Quest ID & link functions to three distinct functions with more descriptive & less generic names, should solve most addon compatibility:
+GetQuestIDForLogIndex(questIndex); GetQuestLinkForLogIndex(questIndex); GetQuestLinkForID(questID)
