@@ -61,8 +61,9 @@ New functions:
 - GetSpeed() function to return runSpeed, swimSpeed of the player in yards per second (7 yards = 100% movement speed)
 - GetSendMailItemLink(). Returns Hyperlink for the item in Sending Mail slot.
 - GetInboxItemLink(itemIndex). Returns Hyperlink for the item in Mailbox slot.
-- GetQuestID(questIndex). Returns ID of the quest in the questlog slot.
-- GetQuestLink(questID). Returns Hyperlink for the quest ID from client cache. If no entry in cache, returns nil and fills the cache from server (fires event QUEST_LOG_UPDATE)
+- GetQuestIDForLogIndex(questIndex). Returns ID for the quest index in your questlog
+- GetQuestLinkForLogIndex(questIndex). Returns Hyperlink for the quest index in your questlog
+- GetQuestLinkForID(questID). Returns Hyperlink for the quest ID from client cache. If no entry in cache, returns nil and fills the cache from server (fires event QUEST_LOG_UPDATE)
 - Tooltip SetHyperlink now supports quest hyperlinks with information from client cache. If no entry in cache, fills the cache from server. Generate Hyperlinks with GetQuestLink or get them directly from Wowhead.
 
 
