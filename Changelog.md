@@ -72,3 +72,11 @@ Generate Hyperlinks with GetQuestLink or get them directly from Wowhead.
 - More Improvements to NameplateMotion Smart Spread mode, added Compact Spread mode.
 - Refactored Quest ID & link functions to three distinct functions with more descriptive & less generic names, should solve most addon compatibility:
 GetQuestIDForLogIndex(questIndex); GetQuestLinkForLogIndex(questIndex); GetQuestLinkForID(questID)
+
+### XX/XX/XXXX: 3.0
+- More code refactoring & performance boosts.
+- Full HD Text support. Requires DXVK (comes bundled with VanillaFixes). The module can be turned off by adding the line "superwow.disableHDText = True" to dxvk.conf in game directory.
+- With HD Text comes the new CVars: OutlineNamesText, OutlineWorldText, ShadowWorldText.
+- Function Change: GetPlayerBuff by default **NO LONGER** shows hidden buffs. The function's filter argument (in addition to HELPFUL | HARMFUL | CANCELABLE | NOT_CANCELABLE ) now also accepts SHOWALL as a conditional argument. It re-introduces hidden buffs to the function. If you want selective hidden buffs search, use this function.
+- New CVar: ForceShowAuras, this makes GetPlayerBuff's filter argument ALWAYS treat SHOWALL as true. If you want hidden buffs back, turn this on.
+- New Function: GetQuestgiverQuestID() Returns questID of the questgiver NPC (or questgiver item) you are currently interacting with.
