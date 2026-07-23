@@ -80,4 +80,21 @@ GetQuestIDForLogIndex(questIndex); GetQuestLinkForLogIndex(questIndex); GetQuest
 - Function Change: GetPlayerBuff by default **NO LONGER** shows hidden buffs. The function's filter argument (in addition to HELPFUL | HARMFUL | CANCELABLE | NOT_CANCELABLE ) now also accepts SHOWALL as a conditional argument. It re-introduces hidden buffs to the function. If you want selective hidden buffs search, use this function.
 - New CVar: ForceShowAuras, this makes GetPlayerBuff's filter argument ALWAYS treat SHOWALL as true. If you want hidden buffs back, turn this on.
 - New Function: GetQuestgiverQuestID() Returns questID of the questgiver NPC (or questgiver item) you are currently interacting with.
+- New Function: AppendText("filename", "textToAppend"), much more efficient than ImportText for small edits (Still recommend caching things and only appending them to file in batches)
 - New Events: SUPERWOW_KEY_DOWN, SUPERWOW_KEY_UP, SUPERWOW_MOUSE_DOWN, SUPERWOW_MOUSE_UP, SUPERWOW_MOUSE_WHEEL. Arg1: Key or button.
+
+- New Functions: GetNumSoundDrivers() returns number of Sound Drivers, GetLoadedSoundDriver() returns index of the currently used Sound Driver, GetSoundDriverName(index) returns name of the Sound Driver index, GetSoundDevices() returns everything at once.
+- New CVar: SoundDriver, used at game start to load a specific SoundDriver. Requires full Game Restart to change.
+
+- New Function: PingLocation(x, y, z [, PingVisual]). Draws one of 5 different ping visuals in your world. Share information with other players through Addon messages to create a complete Pinging communication system.
+
+- Complete rework of coordinates functions:
+The game uses three different types of coordinates
+- - World coordinates { worldX, worldY, worldZ, worldID} refer to the raw coordinates of a point and which world it belongs to. Worlds are "instances", open world included. This means open world Kalimdor is a world, open world Eastern Kingdoms is a world, Blackrock Depths is a world, Molten Core is a world.
+- - Map coordinates { ContinentIndex, ZoneIndex, mapX, mapY } refers to 0-1.0 coordinates of a point in a specific map.
+- - Screen Coordinates { ScreenX, ScreenY } refers to coordinates of a point on your screen. The same coordinates used by the lua API and its frames.
+- - These different coordinates can be converted between each other with the new functions: 
+- - - worldX, worldY, worldZ, worldID = GetScreenToWorldCoords(screenX, screenY)
+- - - screenX, screenY = GetWorldToScreenCoords(worldX, worldY, worldZ)
+- - - worldX, worldY, worldZ, worldID = GetMapToWorldCoords(continentIndex, zoneIndex, mapX, mapY)
+- - - mapX, mapY (of the currently selected map) = GetWorldToMapCoords(x, y [, worldID]) -- if no worldID, assumes the player's current worldID.
