@@ -80,3 +80,4 @@ GetQuestIDForLogIndex(questIndex); GetQuestLinkForLogIndex(questIndex); GetQuest
 - Function Change: GetPlayerBuff by default **NO LONGER** shows hidden buffs. The function's filter argument (in addition to HELPFUL | HARMFUL | CANCELABLE | NOT_CANCELABLE ) now also accepts SHOWALL as a conditional argument. It re-introduces hidden buffs to the function. If you want selective hidden buffs search, use this function.
 - New CVar: ForceShowAuras, this makes GetPlayerBuff's filter argument ALWAYS treat SHOWALL as true. If you want hidden buffs back, turn this on.
 - New Function: GetQuestgiverQuestID() Returns questID of the questgiver NPC (or questgiver item) you are currently interacting with.
+- New Events: SUPERWOW_KEY_DOWN, SUPERWOW_KEY_UP, SUPERWOW_MOUSE_DOWN, SUPERWOW_MOUSE_UP, SUPERWOW_MOUSE_WHEEL. Arg1: Key or button.
