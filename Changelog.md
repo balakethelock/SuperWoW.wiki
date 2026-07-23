@@ -73,7 +73,7 @@ Generate Hyperlinks with GetQuestLink or get them directly from Wowhead.
 - Refactored Quest ID & link functions to three distinct functions with more descriptive & less generic names, should solve most addon compatibility:
 GetQuestIDForLogIndex(questIndex); GetQuestLinkForLogIndex(questIndex); GetQuestLinkForID(questID)
 
-### XX/XX/XXXX: 3.0
+### XX/XX/XXXX: 3.0 **COMING SOON, [join Premium supporters](https://ko-fi.com/balakesuperwow) for early access & behind the scenes info**
 - More code refactoring & performance boosts.
 - Full HD Text support. Requires DXVK (comes bundled with VanillaFixes). The module can be turned off by adding the line "superwow.disableHDText = True" to dxvk.conf in game directory.
 - With HD Text comes the new CVars: OutlineNamesText, OutlineWorldText, ShadowWorldText.
