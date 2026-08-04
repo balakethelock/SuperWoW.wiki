@@ -98,3 +98,5 @@ The game uses three different types of coordinates
 - - - screenX, screenY = GetWorldToScreenCoords(worldX, worldY, worldZ)
 - - - worldX, worldY, worldZ, worldID = GetMapToWorldCoords(continentIndex, zoneIndex, mapX, mapY)
 - - - mapX, mapY (of the currently selected map) = GetWorldToMapCoords(x, y [, worldID]) -- if no worldID, assumes the player's current worldID.
+
+- New Function: IsKeyDown("KeyName") returns 1 if the key is currently being held (example args: "SHIFT", "D", "ENTER")
