@@ -86,7 +86,7 @@ GetQuestIDForLogIndex(questIndex); GetQuestLinkForLogIndex(questIndex); GetQuest
 - New Functions: GetNumSoundDrivers() returns number of Sound Drivers, GetLoadedSoundDriver() returns index of the currently used Sound Driver, GetSoundDriverName(index) returns name of the Sound Driver index, GetSoundDevices() returns everything at once.
 - New CVar: SoundDriver, used at game start to load a specific SoundDriver. Requires full Game Restart to change.
 
-- New Function: PingLocation(x, y, z [, PingVisual]). Draws one of 5 different ping visuals in your world. Share information with other players through Addon messages to create a complete Pinging communication system.
+- New Function: PingLocation(x, y, z [, PingVisual]). PingVisual : 0 to 4, default is 0. Draws one of 5 different ping visuals in your world. Share information with other players through Addon messages to create a complete Pinging communication system.
 
 - Complete rework of coordinates functions:
 The game uses three different types of coordinates
