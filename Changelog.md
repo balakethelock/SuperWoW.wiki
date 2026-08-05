@@ -102,3 +102,5 @@ The game uses three different types of coordinates
 - New Function: IsKeyDown("KeyName") returns 1 if the key is currently being held (example args: "SHIFT", "D", "ENTER")
 
 - Combat Logging now additionally logs to individual Session Files. Can be turned off with CVar "CombatLogSessions"
+
+- New Functions: GetFullLocalTime() and GetFullServerTime() both return year, month, day, weekday, hour, minute, second, millisecond.
