@@ -100,3 +100,5 @@ The game uses three different types of coordinates
 - - - mapX, mapY (of the currently selected map) = GetWorldToMapCoords(x, y [, worldID]) -- if no worldID, assumes the player's current worldID.
 
 - New Function: IsKeyDown("KeyName") returns 1 if the key is currently being held (example args: "SHIFT", "D", "ENTER")
+
+- Combat Logging now additionally logs to individual Session Files. Can be turned off with CVar "CombatLogSessions"
