@@ -39,7 +39,7 @@ _AURA_BROKEN | auraType
 _AURA_BROKEN_SPELL | extraSpellId | extraSpellName | extraSchool | auraType
 _CAST_START | castTime
 _CAST_SUCCESS
-_CAST_FAILED | failedType
+_CAST_FAILED
 _INSTAKILL
 _DURABILITY_DAMAGE
 _DURABILITY_DAMAGE_ALL
