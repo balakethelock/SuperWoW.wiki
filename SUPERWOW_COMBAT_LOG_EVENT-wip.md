@@ -9,7 +9,6 @@ SUPERWOW_COMBAT_LOG_EVENT WIP
 Prefix | 1st Parameter (9th) | 2nd Paramater (10th) | 3rd Parameter (11th)
 -- | -- | -- | --
 SWING
-RANGE | spellId | spellName | spellSchool
 SPELL | spellId | spellName | spellSchool
 SPELL_PERIODIC | spellId | spellName | spellSchool
 ENVIRONMENTAL | environmentalType
