@@ -1,11 +1,12 @@
-SUPERWOW_COMBAT_LOG_EVENT WIP
+# SUPERWOW_COMBAT_LOG_EVENT WIP
 
+## Common Params
 | 1st Param | 2nd Param | 3rd Param | 4th Param | 5th Param | 6th Param | 7th Param | 8th Param |
 | --------  | -------- | -------- | -------- | -------- | -------- |-------- | -------- |
 | timestamp | event    | sourceGUID    | sourceName  | sourceFlags | destGUID | destName  | destFlags |
 
 
-
+## Prefix Params
 Prefix | 1st Parameter (9th) | 2nd Paramater (10th) | 3rd Parameter (11th)
 -- | -- | -- | --
 SWING
@@ -13,7 +14,7 @@ SPELL | spellId | spellName | spellSchool
 SPELL_PERIODIC | spellId | spellName | spellSchool
 ENVIRONMENTAL | environmentalType
 
-
+## Suffix Params
 Suffix | 1st Param | 2nd Param | 3rd Param | 4th Param  | 5th Param | 6th Param | 7th Param | 8th Param | 9th Param
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 _DAMAGE | amount | school | resisted | blocked | absorbed | critical | glancing | crushing | isOffHand
@@ -32,3 +33,6 @@ _CAST_START | castTime
 _CAST_SUCCESS
 _CAST_FAILED
 _INSTAKILL
+
+### Special Events:
+DAMAGE_SHIELD: Params of SPELL prefix + _DAMAGE suffix.
