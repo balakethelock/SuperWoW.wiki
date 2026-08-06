@@ -19,8 +19,6 @@ Suffix | 1st Param | 2nd Param | 3rd Param | 4th Param  | 5th Param | 6th Param 
 _DAMAGE | amount | school | resisted | blocked | absorbed | critical | glancing | crushing | isOffHand
 _MISSED | missType | isOffHand | 
 _HEAL | amount | critical
-_HEAL_ABSORBED | extraGUID | extraName | extraFlags | extraRaidFlags | extraSpellID | extraSpellName | extraSchool | absorbedAmount | #totalAmount
-_ABSORBED
 _ENERGIZE | amount | powerType
 _DRAIN | amount | powerType
 _LEECH | amount | powerType | extraAmount
