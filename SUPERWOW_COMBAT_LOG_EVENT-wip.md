@@ -37,7 +37,7 @@ _AURA_REMOVED_DOSE | auraType | amount
 _AURA_REFRESH | auraType
 _AURA_BROKEN | auraType
 _AURA_BROKEN_SPELL | extraSpellId | extraSpellName | extraSchool | auraType
-_CAST_START
+_CAST_START | castTime
 _CAST_SUCCESS
 _CAST_FAILED | failedType
 _INSTAKILL
