@@ -24,8 +24,8 @@ _DRAIN | amount | powerType
 _LEECH | amount | powerType | extraAmount
 _DISPEL 
 _EXTRA_ATTACKS | amount
-_AURA_APPLIED | auraType | amount
-_AURA_REMOVED | auraType | amount
+_AURA_APPLIED | auraType
+_AURA_REMOVED | auraType
 _AURA_APPLIED_DOSE | auraType | amount
 _AURA_REMOVED_DOSE | auraType | amount
 _CAST_START | castTime
