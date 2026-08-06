@@ -104,3 +104,5 @@ The game uses three different types of coordinates
 - Combat Logging now additionally logs to individual Session Files. Can be turned off with CVar "CombatLogSessions"
 
 - New Functions: GetFullLocalTime() and GetFullServerTime() both return year, month, day, weekday, hour, minute, second, millisecond.
+
+- New Functions: FocusUnit("unit") and ClearFocus(), as well as event PLAYER_FOCUS_CHANGED that fires on Focus change. Focus is now accepted as a unit identifier for lua Functions, and can appended with suffixes "target", "pet", "owner" like all other unit identifiers.
