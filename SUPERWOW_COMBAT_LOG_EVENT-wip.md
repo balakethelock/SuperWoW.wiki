@@ -24,10 +24,7 @@ _ABSORBED
 _ENERGIZE | amount | powerType
 _DRAIN | amount | powerType | extraAmount
 _LEECH | amount | powerType | extraAmount
-_INTERRUPT | extraSpellId | extraSpellName | extraSchool
-_DISPEL | extraSpellId | extraSpellName | extraSchool | auraType
-_DISPEL_FAILED | extraSpellId | extraSpellName | extraSchool
-_STOLEN | extraSpellId | extraSpellName | extraSchool | auraType
+_DISPEL 
 _EXTRA_ATTACKS | amount
 _AURA_APPLIED | auraType | amount
 _AURA_REMOVED | auraType | amount
@@ -40,8 +37,5 @@ _CAST_START | castTime
 _CAST_SUCCESS
 _CAST_FAILED
 _INSTAKILL
-_DURABILITY_DAMAGE
-_DURABILITY_DAMAGE_ALL
 _CREATE
 _SUMMON
-_RESURRECT
