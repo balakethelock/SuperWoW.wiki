@@ -15,7 +15,7 @@ SPELL_PERIODIC | spellId | spellName | spellSchool
 ENVIRONMENTAL | environmentalType
 
 
-Suffix | 1st Param (12th) | 2nd Param (13th) | 3rd Param (14th) | 4th Param (15th) | 5th Param (16th) | 6th Param (17th) | 7th Param (18th) | 8th Param (19th) | 9th Param (20th)
+Suffix | 1st Param | 2nd Param | 3rd Param | 4th Param  | 5th Param | 6th Param | 7th Param | 8th Param | 9th Param
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 _DAMAGE | amount | school | resisted | blocked | absorbed | critical | glancing | crushing | isOffHand
 _MISSED | missType | isOffHand | 
