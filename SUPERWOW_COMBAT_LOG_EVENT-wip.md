@@ -22,7 +22,7 @@ _HEAL | amount | critical
 _HEAL_ABSORBED | extraGUID | extraName | extraFlags | extraRaidFlags | extraSpellID | extraSpellName | extraSchool | absorbedAmount | #totalAmount
 _ABSORBED
 _ENERGIZE | amount | powerType
-_DRAIN | amount | powerType | extraAmount
+_DRAIN | amount | powerType
 _LEECH | amount | powerType | extraAmount
 _DISPEL 
 _EXTRA_ATTACKS | amount
