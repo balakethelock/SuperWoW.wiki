@@ -35,4 +35,5 @@ _CAST_FAILED
 _INSTAKILL
 
 ### Special Events:
-DAMAGE_SHIELD: Params of SPELL prefix + _DAMAGE suffix.
+DAMAGE_SPLIT: Params of SPELL prefix + _DAMAGE suffix.
+DAMAGE_SHIELD: Params of no prefix + _DAMAGE suffix.
