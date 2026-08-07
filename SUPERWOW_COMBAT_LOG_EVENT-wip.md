@@ -36,4 +36,5 @@ _INSTAKILL
 
 ### Special Events:
 DAMAGE_SPLIT: Params of SPELL prefix + _DAMAGE suffix.
+
 DAMAGE_SHIELD: Params of no prefix + _DAMAGE suffix.
