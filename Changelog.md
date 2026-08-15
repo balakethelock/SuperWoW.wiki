@@ -108,3 +108,11 @@ The game uses three different types of coordinates
 - New Functions: FocusUnit("unit") and ClearFocus(), as well as event PLAYER_FOCUS_CHANGED that fires on Focus change. Focus is now accepted as a unit identifier for lua Functions, and can appended with suffixes "target", "pet", "owner" like all other unit identifiers.
 
 - New Event: [SUPERWOW_COMBAT_LOG_EVENT](https://github.com/balakethelock/SuperWoW/wiki/SUPERWOW_COMBAT_LOG_EVENT-wip)
+
+- New CVar: "XPText" Toggles off world XP Text.
+
+- New CVar: "ForceTimeOfDay" Sets world to a specific daytime (Visual change only)
+
+- New CVar: "SkyOffset" Enables [immersive sky mode](https://www.youtube.com/watch?v=die4OURQ6e8).
+
+- New SuperAPI setting: Extended Horizons uncaps Fog, Farclip and HorizonFarClip.
