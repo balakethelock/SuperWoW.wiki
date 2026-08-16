@@ -116,3 +116,9 @@ The game uses three different types of coordinates
 - New CVar: "SkyOffset" Enables [immersive sky mode](https://www.youtube.com/watch?v=die4OURQ6e8).
 
 - New SuperAPI setting: Extended Horizons uncaps Fog, Farclip and HorizonFarClip.
+
+- New CVar: "ModernSwimming" Enables modern wow swimming motions (Jump to go up, sit to go down)
+
+- New CVar: "NameplateVerticalSpacing" changes height of unit Nameplates for custom nameplate Motion algorithms
+
+- Fixed client glitch where it thinks keyboard turning counts as moving & cancels player channels.
