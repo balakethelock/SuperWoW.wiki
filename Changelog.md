@@ -122,3 +122,5 @@ The game uses three different types of coordinates
 - New CVar: "NameplateVerticalSpacing" changes height of unit Nameplates for custom nameplate Motion algorithms
 
 - Fixed client glitch where it thinks keyboard turning counts as moving & cancels player channels.
+
+- Fixed some crashing issues with macros that bypass 256 characters in a single line.
