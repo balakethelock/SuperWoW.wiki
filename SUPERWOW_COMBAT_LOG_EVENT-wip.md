@@ -35,9 +35,9 @@ _CAST_FAILED
 _INSTAKILL
 
 ### Special Events:
-DAMAGE_SPLIT: Params of SPELL prefix + _DAMAGE suffix.
+DAMAGE_SPLIT: Params of SPELL prefix + _DAMAGE suffix. (Blessing of Sacrifice-like effects)
 
-DAMAGE_SHIELD: Params of no prefix + _DAMAGE suffix.
+DAMAGE_SHIELD: Params of no prefix + _DAMAGE suffix. (Thorns-like effects)
 
 UNIT_DIED
 
