@@ -124,3 +124,5 @@ The game uses three different types of coordinates
 - Fixed client glitch where it thinks keyboard turning counts as moving & cancels player channels.
 
 - Fixed some crashing issues with macros that bypass 256 characters in a single line.
+
+- Tooltip now always show item sale value by default.
