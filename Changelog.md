@@ -126,3 +126,5 @@ The game uses three different types of coordinates
 - Fixed some crashing issues with macros that bypass 256 characters in a single line.
 
 - Tooltip now always show item sale value by default.
+
+- Patch-9 for targeting circles is no longer required, the mod now loads the textures from SuperAPI.
