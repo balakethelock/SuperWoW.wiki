@@ -130,3 +130,5 @@ The game uses three different types of coordinates
 - Patch-9 for targeting circles is no longer required, the mod now loads the textures from SuperAPI.
 
 - New CVars group for Unit Names visibility. Now allows filtering names by reaction (hostile or friendly) and type (player, creature, totem, pet, guardian, critter)
+
+- Implemented Retail-like minimap blip tracking for NPCs, raid members, and target markers.
