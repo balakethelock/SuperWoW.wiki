@@ -128,3 +128,5 @@ The game uses three different types of coordinates
 - Tooltip now always show item sale value by default.
 
 - Patch-9 for targeting circles is no longer required, the mod now loads the textures from SuperAPI.
+
+- New CVars group for Unit Names visibility. Now allows filtering names by reaction (hostile or friendly) and type (player, creature, totem, pet, guardian, critter)
