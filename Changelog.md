@@ -132,3 +132,5 @@ The game uses three different types of coordinates
 - New CVars group for Unit Names visibility. Now allows filtering names by reaction (hostile or friendly) and type (player, creature, totem, pet, guardian, critter)
 
 - Implemented Retail-like minimap blip tracking for NPCs, raid members, and target markers.
+
+- ImportFile, ExportFile, and AppendFile can support Protection. Protected files created by an addon are placed in a directory specific to that addon which can't be accessed by other addons.
